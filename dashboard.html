@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link real="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- Top Header -->
+    <div class="header">
+        <h2>Mobile Banking</h2>
+        <p>Welcome back</p>
+    </div>
+
+    <!-- Balance Card -->
+    <div class="card">
+        <div class="card-header">
+            <h3>Balance</h3>
+            <button class="eye-btn" onclick="toggleBalance()">👁️</button>
+        </div>
+        <p id="balance" class="balance">10,000 ETB</p>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="actions">
+        <div class="action" onclick="sendMoney()">
+            <span>💸</span>
+            <p>Send</p>
+        </div>
+
+        <div class="action" onclick="buyAirtime()">
+            <span>📱</span>
+            <p>Airtime</p>
+        </div>
+    </div>
+
+    <!-- Forms -->
+    <div class="section">
+        <input type="text" id="receiver" placeholder="Receiver Account">
+        <input type="number" id="amount" placeholder="Amount">
+    </div>
+
+    <div class="section">
+        <input type="text" id="phone" placeholder="Phone Number">
+        <input type="number" id="airtimeAmount" placeholder="Amount">
+    </div>
+
+    <!-- Transactions -->
+    <div class="transactions-section" >
+        <h3>Transactions</h3>
+        <ul id="transactions"></ul>
+    </div>
+
+</div>
+
+<div class="bottom-nav">
+    <div class="nav-item active" onclick="goHome()">
+        <span>🏠</span>
+        <p>Home</p>
+    </div>
+
+    <div class="nav-item" onclick="goHistory()">
+        <span>📜</span>
+        <p>History</p>
+    </div>
+
+    <div class="nav-item" onclick="goProfile()">
+        <span>👤</span>
+        <p>Profile</p>
+    </div>
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>
